@@ -1,0 +1,18 @@
+docs/source/_toctree.yml
+  h_560c041405b7c0 204-205
+docs/source/onero_h1.mdx
+  h_560c041405b7c0 1-119
+docs/source/third_party_robots.mdx
+  h_560c041405b7c0 215
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "32aee43694310216ce37d8a9d275b235c32b8de6",
+  "prompts": {},
+  "humans": {
+    "h_560c041405b7c0": {
+      "author": "lvwenyi01 <294718346+lvwenyi01@users.noreply.github.com>"
+    }
+  }
+}
